@@ -4,6 +4,6 @@
 
 - shot-prompting.ipynb
 
-env config
-basics of open api calls
-zero shot, one shot, few shot prompting
+1. env config
+2. basics of open api calls
+3. zero shot, one shot, few shot prompting
