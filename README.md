@@ -14,3 +14,8 @@
 2. checked stateless feature
 3. defined class and function
 4. if else statements
+
+- cot.ipynb
+
+1. chain of thought of llm
+2. structuring llm output into class or json
